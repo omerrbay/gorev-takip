@@ -55,4 +55,4 @@ Netlify ayarları: **Build command:** `npm run build` · **Publish directory:** 
 
 ## Canlı Demo
 
-🔗 _Netlify linkini buraya ekle_
+🔗 https://gorev-takip-omerrbay.netlify.app
